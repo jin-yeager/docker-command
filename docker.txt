@@ -1,0 +1,20 @@
+docker pull mysql:8.0
+docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=react -p 3306:3306 -d mysql:8.0
+
+
+docker run -it --rm openjdk:17-jdk bash
+
+docker images
+docker ps
+
+
+docker pull node
+
+
+docker run -it --rm node bash
+
+curl http://localhost:3000
+
+docker stop 907a2f41ba4d 
+docker rm 907a2f41ba4d 
+docker rmi 907a2f41ba4d 
